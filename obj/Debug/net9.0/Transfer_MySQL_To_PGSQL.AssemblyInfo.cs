@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Transfer_MySQL_To_PGSQL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e0476d24e9e69ca8f0d8c5e9ce442dc7b6975bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Transfer_MySQL_To_PGSQL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Transfer_MySQL_To_PGSQL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

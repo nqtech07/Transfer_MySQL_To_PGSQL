@@ -49,3 +49,4 @@
 /home/naved-qureshi/project/DotNetproject/ETL/Transfer_MySQL_To_PGSQL/obj/Debug/net9.0/Transfer_MySQL_To_PGSQL.pdb
 /home/naved-qureshi/project/DotNetproject/ETL/Transfer_MySQL_To_PGSQL/obj/Debug/net9.0/Transfer_MySQL_To_PGSQL.genruntimeconfig.cache
 /home/naved-qureshi/project/DotNetproject/ETL/Transfer_MySQL_To_PGSQL/obj/Debug/net9.0/ref/Transfer_MySQL_To_PGSQL.dll
+/home/naved-qureshi/project/DotNetproject/ETL/Transfer_MySQL_To_PGSQL/obj/Debug/net9.0/Transfer_MySQL_To_PGSQL.sourcelink.json
